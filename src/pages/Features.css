@@ -1,0 +1,55 @@
+.features-section {
+  padding: 60px 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.features-section h2 {
+  color: #002b5b;
+  font-size: 28px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.feature-card {
+  width: 250px;
+  text-align: left; /* left-aligned content */
+}
+
+.feature-card img {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 20px;
+  background-color: #2dcbd2;
+  border-radius: 50%;
+  padding: 15px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #33006F;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #1d1160;
+  line-height: 1.5;
+}
+
+.feature-card img.home-image {
+  object-fit: cover;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  padding: 1px;
+  border: 5px solid #1d1160;
+  background-color: transparent;
+}

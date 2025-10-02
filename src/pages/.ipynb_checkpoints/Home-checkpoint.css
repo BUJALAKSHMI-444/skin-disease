@@ -1,0 +1,98 @@
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  
+  padding: 90px 60px;
+  background: transparent;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  margin-right: 40px;
+   
+}
+
+
+
+.hero-content h1 {
+  font-size: 4rem;
+  color: #3c2a4d;
+  margin-bottom: 20px;
+  text-align: left;  /* <-- changed from center to left */
+}
+
+
+.hero-content p {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  text-align: left; /* left-aligned content */
+}
+
+.hero-content button {
+  padding: 12px 25px;
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero-content button:hover {
+  background-color: #bf360c;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+}
+
+/* Common to all sections */
+section {
+  background: transparent;
+  color: white;
+  padding: 60px 20px;
+}
+
+.headline {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.upload-btn {
+  margin-top: 30px;
+  background-color: #ffffff;
+  color: #6a11cb;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.upload-btn:hover {
+  background-color: gold;
+  color: black;
+}

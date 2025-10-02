@@ -1,0 +1,92 @@
+.admin-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #FFFEF7;
+}
+
+.admin-section {
+  background: #f4f6f8;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #2c3e50;
+}
+
+.admin-section h2 {
+  margin-bottom: 15px;
+  color: #34495e;
+}
+.admin-section h3 {
+  text-align: center;
+  font-size: 1.4rem;       /* Bigger size */
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #060270;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ccc;  /* line below heading */
+}
+
+.user-management table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #2c3e50;
+}
+
+.user-management th,
+.user-management td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.user-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-initial {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #3498db;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.delete-btn,
+.history-btn {
+  padding: 6px 12px;
+  min-width: 100px;
+  text-align: center;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  margin-right: 10px;
+}
+.delete-btn:hover { background: #c0392b; }
+
+.history-btn {
+  background: #3498db;
+  color: white;
+}
+.history-btn:hover { background: #2980b9; }

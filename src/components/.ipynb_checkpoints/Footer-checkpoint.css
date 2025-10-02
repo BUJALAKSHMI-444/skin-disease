@@ -1,0 +1,28 @@
+/* Footer.css - Updated to match cosmic aesthetic */
+
+footer {
+  color: #FFFFFF !important; /* force white text */
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.95rem;
+  background-color: rgba(60, 42, 77, 0.85);  /* translucent for gradient */
+  backdrop-filter: blur(10px); /* subtle blur over background */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin-top: 50px;
+}
+
+footer, footer * {
+  color: #FFFFFF !important; /* ensure all child elements are white */
+}
+
+footer a {
+  color: #FFFFFF !important;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color: #fff3b0 !important;
+}

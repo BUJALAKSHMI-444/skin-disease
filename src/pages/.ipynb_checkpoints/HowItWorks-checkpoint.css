@@ -1,0 +1,90 @@
+/* src/pages/HowItWorks.css */
+
+.howitworks {
+  padding: 60px 30px;
+  background-color: transparent;
+  text-align: center; /* ensures section text like h2 is centered */
+}
+
+.howitworks h2 {
+  font-size: 3rem;
+  color: #3c2a4d;
+  margin-bottom: 10px;
+  text-align: center; /* heading centered */
+}
+
+.howitworks .subtitle {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 40px;
+  text-align: center; /* subtitle centered */
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.step-card {
+  background-color: #ffffff;
+  padding: 30px;
+  max-width: 230px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: center; /* content inside cards centered */
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+}
+
+.step-card h3 {
+  margin: 10px 0 5px;
+  color: #007acc;
+  font-size: 1.1rem;
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.try-now-btn {
+  margin-top: 40px;
+  padding: 28px 30px;
+  background-color: #8B0000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.try-now-btn:hover {
+  background-color: #007acc;
+}
+
+/* Common to all sections */
+section {
+  background: transparent;
+  color: white;
+  padding: 60px 20px;
+}
+
+.headline {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  text-align: center; /* ensures any generic subtitle centered */
+}

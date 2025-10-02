@@ -1,0 +1,1337 @@
+[
+  {
+    "email": "guest@example.com",
+    "prediction": "acne",
+    "confidence": 0.9999880790710449,
+    "probabilities": {
+      "Nail_psoriasis": 4.576876377893058e-11,
+      "SJS-TEN": 1.1920736142201349e-05,
+      "Vitiligo": 6.029556409714587e-09,
+      "acne": 0.9999880790710449,
+      "hyperpigmentation": 2.216391692400066e-08
+    },
+    "timestamp": "27/08/2025, 18:29:04"
+  },
+  {
+    "email": "guest@example.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9999732971191406,
+    "probabilities": {
+      "Nail_psoriasis": 1.5628216942786821e-06,
+      "SJS-TEN": 1.9848122974508442e-05,
+      "Vitiligo": 0.9999732971191406,
+      "acne": 2.8993061285120802e-09,
+      "hyperpigmentation": 5.264216724754078e-06
+    },
+    "timestamp": "27/08/2025, 18:34:43"
+  },
+  {
+    "email": "guest@example.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9997135996818542,
+    "probabilities": {
+      "Nail_psoriasis": 0.9997135996818542,
+      "SJS-TEN": 0.00028573095914907753,
+      "Vitiligo": 1.7201601565375313e-07,
+      "acne": 1.4385888391643675e-07,
+      "hyperpigmentation": 3.415437959120027e-07
+    },
+    "timestamp": "27/08/2025, 18:44:42"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999651908874512,
+    "probabilities": {
+      "Nail_psoriasis": 4.585148971614217e-08,
+      "SJS-TEN": 2.652281636983389e-06,
+      "Vitiligo": 3.1776504329172894e-05,
+      "acne": 3.4521070801929454e-07,
+      "hyperpigmentation": 0.9999651908874512
+    },
+    "timestamp": "27/08/2025, 19:02:47"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9999732971191406,
+    "probabilities": {
+      "Nail_psoriasis": 1.5628216942786821e-06,
+      "SJS-TEN": 1.9848122974508442e-05,
+      "Vitiligo": 0.9999732971191406,
+      "acne": 2.8993061285120802e-09,
+      "hyperpigmentation": 5.264216724754078e-06
+    },
+    "timestamp": "27/08/2025, 19:11:49"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9997135996818542,
+    "probabilities": {
+      "Nail_psoriasis": 0.9997135996818542,
+      "SJS-TEN": 0.00028573095914907753,
+      "Vitiligo": 1.7201601565375313e-07,
+      "acne": 1.4385888391643675e-07,
+      "hyperpigmentation": 3.415437959120027e-07
+    },
+    "timestamp": "27/08/2025, 19:14:54"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 3.5607540543490176e-14,
+      "SJS-TEN": 7.250972267058842e-09,
+      "Vitiligo": 1.998501808486708e-08,
+      "acne": 8.937805356934447e-12,
+      "hyperpigmentation": 1.0
+    },
+    "timestamp": "27/08/2025, 19:20:13"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9999039173126221,
+    "probabilities": {
+      "Nail_psoriasis": 0.9999039173126221,
+      "SJS-TEN": 9.457739361096174e-05,
+      "Vitiligo": 5.9034840660388e-07,
+      "acne": 5.24862002748705e-07,
+      "hyperpigmentation": 5.227304882282624e-07
+    },
+    "timestamp": "27/08/2025, 20:04:44"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9999995231628418,
+    "probabilities": {
+      "Nail_psoriasis": 2.4100830706141885e-11,
+      "SJS-TEN": 4.735113918741263e-07,
+      "Vitiligo": 6.905751970265328e-09,
+      "acne": 0.9999995231628418,
+      "hyperpigmentation": 3.5943470422239443e-09
+    },
+    "timestamp": "27/08/2025, 20:12:21"
+  },
+  {
+    "email": "Maya@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999624490737915,
+    "probabilities": {
+      "Nail_psoriasis": 1.199027432896571e-09,
+      "SJS-TEN": 9.09605489596288e-07,
+      "Vitiligo": 3.66309832315892e-05,
+      "acne": 1.0440643904985336e-09,
+      "hyperpigmentation": 0.9999624490737915
+    },
+    "timestamp": "27/08/2025, 20:19:32"
+  },
+  {
+    "email": "deepthi@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.999891996383667,
+    "probabilities": {
+      "Nail_psoriasis": 1.969809737545347e-08,
+      "SJS-TEN": 4.4651875214185566e-05,
+      "Vitiligo": 3.281148019596003e-05,
+      "acne": 0.999891996383667,
+      "hyperpigmentation": 3.0505334507324733e-05
+    },
+    "timestamp": "28/08/2025, 03:50:57"
+  },
+  {
+    "email": "deepthi@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9997135996818542,
+    "probabilities": {
+      "Nail_psoriasis": 0.9997135996818542,
+      "SJS-TEN": 0.00028573095914907753,
+      "Vitiligo": 1.7201601565375313e-07,
+      "acne": 1.4385888391643675e-07,
+      "hyperpigmentation": 3.415437959120027e-07
+    },
+    "timestamp": "28/08/2025, 03:51:11"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999624490737915,
+    "probabilities": {
+      "Nail_psoriasis": 1.199027432896571e-09,
+      "SJS-TEN": 9.09605489596288e-07,
+      "Vitiligo": 3.66309832315892e-05,
+      "acne": 1.0440643904985336e-09,
+      "hyperpigmentation": 0.9999624490737915
+    },
+    "timestamp": "28/08/2025, 05:27:03"
+  },
+  {
+    "email": "maheswari@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9999732971191406,
+    "probabilities": {
+      "Nail_psoriasis": 1.5628216942786821e-06,
+      "SJS-TEN": 1.9848122974508442e-05,
+      "Vitiligo": 0.9999732971191406,
+      "acne": 2.8993061285120802e-09,
+      "hyperpigmentation": 5.264216724754078e-06
+    },
+    "timestamp": "28/08/2025, 05:47:23"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9965046644210815,
+    "probabilities": {
+      "Nail_psoriasis": 0.0011218757135793567,
+      "SJS-TEN": 0.9965046644210815,
+      "Vitiligo": 0.0016242206329479814,
+      "acne": 0.00047805995563976467,
+      "hyperpigmentation": 0.00027118896832689643
+    },
+    "timestamp": "31/08/2025, 03:39:17"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9996984004974365,
+    "probabilities": {
+      "Nail_psoriasis": 0.00027083701570518315,
+      "SJS-TEN": 0.9996984004974365,
+      "Vitiligo": 2.6766469090944156e-05,
+      "acne": 1.237284209310019e-06,
+      "hyperpigmentation": 2.6892289497482125e-06
+    },
+    "timestamp": "31/08/2025, 03:39:46"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999953508377075,
+    "probabilities": {
+      "Nail_psoriasis": 3.6914443057867175e-08,
+      "SJS-TEN": 0.9999953508377075,
+      "Vitiligo": 4.530229944066377e-06,
+      "acne": 1.1698047330810368e-07,
+      "hyperpigmentation": 7.925609502024145e-09
+    },
+    "timestamp": "31/08/2025, 03:41:53"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.7303360104560852,
+    "probabilities": {
+      "Nail_psoriasis": 0.15393982827663422,
+      "SJS-TEN": 0.032987214624881744,
+      "Vitiligo": 0.08260143548250198,
+      "acne": 0.7303360104560852,
+      "hyperpigmentation": 0.00013557916099671274
+    },
+    "timestamp": "31/08/2025, 03:42:20"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.6654350757598877,
+    "probabilities": {
+      "Nail_psoriasis": 0.13216425478458405,
+      "SJS-TEN": 0.19585226476192474,
+      "Vitiligo": 0.6654350757598877,
+      "acne": 0.005963996518403292,
+      "hyperpigmentation": 0.0005844594561494887
+    },
+    "timestamp": "31/08/2025, 03:51:41"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 3.5607540543490176e-14,
+      "SJS-TEN": 7.250972267058842e-09,
+      "Vitiligo": 1.998501808486708e-08,
+      "acne": 8.937805356934447e-12,
+      "hyperpigmentation": 1.0
+    },
+    "timestamp": "31/08/2025, 03:55:41"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9577015042304993,
+    "probabilities": {
+      "Nail_psoriasis": 0.001948102144524455,
+      "SJS-TEN": 0.9577015042304993,
+      "Vitiligo": 0.029748743399977684,
+      "acne": 0.001354904263280332,
+      "hyperpigmentation": 0.009246745146811008
+    },
+    "timestamp": "31/08/2025, 03:55:51"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9962672591209412,
+    "probabilities": {
+      "Nail_psoriasis": 0.0021850934717804193,
+      "SJS-TEN": 7.338324940064922e-05,
+      "Vitiligo": 0.9962672591209412,
+      "acne": 0.0005566979525610805,
+      "hyperpigmentation": 0.000917660363484174
+    },
+    "timestamp": "31/08/2025, 03:56:03"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.6405330300331116,
+    "probabilities": {
+      "Nail_psoriasis": 0.302150160074234,
+      "SJS-TEN": 0.03564832732081413,
+      "Vitiligo": 0.6405330300331116,
+      "acne": 0.017454572021961212,
+      "hyperpigmentation": 0.004213916603475809
+    },
+    "timestamp": "31/08/2025, 03:56:15"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown / Cannot Predict",
+    "confidence": 0.6755610704421997,
+    "probabilities": {
+      "Nail_psoriasis": 0.027515411376953125,
+      "SJS-TEN": 0.06341760605573654,
+      "Vitiligo": 0.2091488093137741,
+      "acne": 0.6755610704421997,
+      "hyperpigmentation": 0.024357056245207787
+    },
+    "entropy": 0.9564746022224426,
+    "timestamp": "31/08/2025, 03:58:59"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown / Cannot Predict",
+    "confidence": 0.6405330300331116,
+    "probabilities": {
+      "Nail_psoriasis": 0.302150160074234,
+      "SJS-TEN": 0.03564832732081413,
+      "Vitiligo": 0.6405330300331116,
+      "acne": 0.017454572021961212,
+      "hyperpigmentation": 0.004213916603475809
+    },
+    "entropy": 0.8595107793807983,
+    "timestamp": "31/08/2025, 03:59:15"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown / Cannot Predict",
+    "confidence": 0.6405330300331116,
+    "probabilities": {
+      "Nail_psoriasis": 0.302150160074234,
+      "SJS-TEN": 0.03564832732081413,
+      "Vitiligo": 0.6405330300331116,
+      "acne": 0.017454572021961212,
+      "hyperpigmentation": 0.004213916603475809
+    },
+    "entropy": 0.8595107793807983,
+    "timestamp": "31/08/2025, 04:02:59"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Cannot Determine Disease,Try another image",
+    "confidence": 0.6405330300331116,
+    "probabilities": {
+      "Nail_psoriasis": 0.302150160074234,
+      "SJS-TEN": 0.03564832732081413,
+      "Vitiligo": 0.6405330300331116,
+      "acne": 0.017454572021961212,
+      "hyperpigmentation": 0.004213916603475809
+    },
+    "entropy": 0.8595107793807983,
+    "timestamp": "31/08/2025, 04:03:25"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.6405330300331116,
+    "probabilities": {
+      "Nail_psoriasis": 0.302150160074234,
+      "SJS-TEN": 0.03564832732081413,
+      "Vitiligo": 0.6405330300331116,
+      "acne": 0.017454572021961212,
+      "hyperpigmentation": 0.004213916603475809
+    },
+    "entropy": 0.8595107793807983,
+    "timestamp": "31/08/2025, 04:04:57"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.8203360438346863,
+    "probabilities": {
+      "Nail_psoriasis": 0.07957997918128967,
+      "SJS-TEN": 0.022746417671442032,
+      "Vitiligo": 0.07516209036111832,
+      "acne": 0.8203360438346863,
+      "hyperpigmentation": 0.0021754854824393988
+    },
+    "entropy": 0.657798707485199,
+    "timestamp": "31/08/2025, 04:23:13"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot ",
+    "confidence": 0.738813042640686,
+    "probabilities": {
+      "Nail_psoriasis": 0.011022095568478107,
+      "SJS-TEN": 0.738813042640686,
+      "Vitiligo": 0.14361359179019928,
+      "acne": 0.10047432035207748,
+      "hyperpigmentation": 0.006076968275010586
+    },
+    "entropy": 0.8139206171035767,
+    "timestamp": "31/08/2025, 07:39:11"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot ",
+    "confidence": 0.6410598158836365,
+    "probabilities": {
+      "Nail_psoriasis": 0.01008717529475689,
+      "SJS-TEN": 0.6410598158836365,
+      "Vitiligo": 0.21265757083892822,
+      "acne": 0.13559521734714508,
+      "hyperpigmentation": 0.0006002953159622848
+    },
+    "entropy": 0.9359941482543945,
+    "timestamp": "31/08/2025, 07:39:27"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot ",
+    "confidence": 0.7307624220848083,
+    "probabilities": {
+      "Nail_psoriasis": 0.00554038817062974,
+      "SJS-TEN": 0.1559232920408249,
+      "Vitiligo": 0.7307624220848083,
+      "acne": 0.031428463757038116,
+      "hyperpigmentation": 0.07634548097848892
+    },
+    "entropy": 0.852910041809082,
+    "timestamp": "31/08/2025, 07:41:13"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9998272061347961,
+    "probabilities": {
+      "Nail_psoriasis": 0.00010930978169199079,
+      "SJS-TEN": 1.339950472356577e-06,
+      "Vitiligo": 0.9998272061347961,
+      "acne": 4.03953563363757e-05,
+      "hyperpigmentation": 2.183297328883782e-05
+    },
+    "entropy": 0.001830893917940557,
+    "timestamp": "31/08/2025, 07:41:39"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9999996423721313,
+    "probabilities": {
+      "Nail_psoriasis": 3.589647296856763e-13,
+      "SJS-TEN": 3.3684884215290367e-07,
+      "Vitiligo": 9.783424070874958e-10,
+      "acne": 0.9999996423721313,
+      "hyperpigmentation": 1.6104338695921427e-10
+    },
+    "entropy": 5.388945282902569e-06,
+    "timestamp": "31/08/2025, 07:41:48"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999992847442627,
+    "probabilities": {
+      "Nail_psoriasis": 1.8170712330622951e-12,
+      "SJS-TEN": 2.557207494646718e-07,
+      "Vitiligo": 4.776334776579461e-07,
+      "acne": 1.5772806394309669e-09,
+      "hyperpigmentation": 0.9999992847442627
+    },
+    "entropy": 1.1557716788956895e-05,
+    "timestamp": "31/08/2025, 07:41:57"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999951124191284,
+    "probabilities": {
+      "Nail_psoriasis": 5.6624154254336645e-09,
+      "SJS-TEN": 0.9999951124191284,
+      "Vitiligo": 3.2264167657558573e-06,
+      "acne": 1.7005506833811523e-06,
+      "hyperpigmentation": 2.858945302719462e-10
+    },
+    "entropy": 6.83609614497982e-05,
+    "timestamp": "31/08/2025, 07:42:06"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9956012964248657,
+    "probabilities": {
+      "Nail_psoriasis": 0.003754757344722748,
+      "SJS-TEN": 0.0002930937916971743,
+      "Vitiligo": 0.9956012964248657,
+      "acne": 0.0003051700768992305,
+      "hyperpigmentation": 4.573883779812604e-05
+    },
+    "entropy": 0.03066990338265896,
+    "timestamp": "31/08/2025, 07:43:26"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.8620631694793701,
+    "probabilities": {
+      "Nail_psoriasis": 0.1378115564584732,
+      "SJS-TEN": 0.00010960357030853629,
+      "Vitiligo": 0.8620631694793701,
+      "acne": 3.5624273095891112e-06,
+      "hyperpigmentation": 1.2144852917117532e-05
+    },
+    "entropy": 0.40225908160209656,
+    "timestamp": "31/08/2025, 07:45:32"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "31/08/2025, 07:47:57"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 1.0,
+      "SJS-TEN": 3.4216625088845376e-09,
+      "Vitiligo": 7.1141985635847504e-09,
+      "acne": 1.819607131636758e-09,
+      "hyperpigmentation": 1.7128857360271255e-11
+    },
+    "entropy": 2.2277787081748102e-07,
+    "timestamp": "31/08/2025, 07:49:22"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 1.0,
+      "SJS-TEN": 3.4216625088845376e-09,
+      "Vitiligo": 7.1141985635847504e-09,
+      "acne": 1.819607131636758e-09,
+      "hyperpigmentation": 1.7128857360271255e-11
+    },
+    "entropy": 2.2277787081748102e-07,
+    "timestamp": "31/08/2025, 07:49:54"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999971389770508,
+    "probabilities": {
+      "Nail_psoriasis": 3.514533108983642e-09,
+      "SJS-TEN": 0.9999971389770508,
+      "Vitiligo": 6.556042109195914e-08,
+      "acne": 2.699541255424265e-06,
+      "hyperpigmentation": 1.2628245116275139e-09
+    },
+    "entropy": 3.862758967443369e-05,
+    "timestamp": "31/08/2025, 07:56:54"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9707219004631042,
+    "probabilities": {
+      "Nail_psoriasis": 6.676424618490273e-06,
+      "SJS-TEN": 0.008778242394328117,
+      "Vitiligo": 0.02047811821103096,
+      "acne": 1.503687508375151e-05,
+      "hyperpigmentation": 0.9707219004631042
+    },
+    "entropy": 0.15028801560401917,
+    "timestamp": "31/08/2025, 08:37:14"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "31/08/2025, 15:26:47"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999971389770508,
+    "probabilities": {
+      "Nail_psoriasis": 3.514533108983642e-09,
+      "SJS-TEN": 0.9999971389770508,
+      "Vitiligo": 6.556042109195914e-08,
+      "acne": 2.699541255424265e-06,
+      "hyperpigmentation": 1.2628245116275139e-09
+    },
+    "entropy": 3.862758967443369e-05,
+    "timestamp": "31/08/2025, 15:31:25"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9956012964248657,
+    "probabilities": {
+      "Nail_psoriasis": 0.003754757344722748,
+      "SJS-TEN": 0.0002930937916971743,
+      "Vitiligo": 0.9956012964248657,
+      "acne": 0.0003051700768992305,
+      "hyperpigmentation": 4.573883779812604e-05
+    },
+    "entropy": 0.03066990338265896,
+    "timestamp": "31/08/2025, 15:31:35"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999971389770508,
+    "probabilities": {
+      "Nail_psoriasis": 3.514533108983642e-09,
+      "SJS-TEN": 0.9999971389770508,
+      "Vitiligo": 6.556042109195914e-08,
+      "acne": 2.699541255424265e-06,
+      "hyperpigmentation": 1.2628245116275139e-09
+    },
+    "entropy": 3.862758967443369e-05,
+    "timestamp": "08/09/2025, 02:06:54"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9310621023178101,
+    "probabilities": {
+      "Nail_psoriasis": 9.198647603625432e-05,
+      "SJS-TEN": 0.0037498888559639454,
+      "Vitiligo": 0.9310621023178101,
+      "acne": 9.79878386715427e-05,
+      "hyperpigmentation": 0.0649980828166008
+    },
+    "entropy": 0.26687705516815186,
+    "timestamp": "08/09/2025, 02:08:00"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9999650716781616,
+    "probabilities": {
+      "Nail_psoriasis": 5.972603503323626e-06,
+      "SJS-TEN": 2.8817645215895027e-05,
+      "Vitiligo": 0.9999650716781616,
+      "acne": 1.0163869035295647e-07,
+      "hyperpigmentation": 5.1204715134645085e-08
+    },
+    "entropy": 0.000410500360885635,
+    "timestamp": "08/09/2025, 02:09:29"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "08/09/2025, 02:09:39"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9992590546607971,
+    "probabilities": {
+      "Nail_psoriasis": 0.00014033577463123947,
+      "SJS-TEN": 0.0005841990350745618,
+      "Vitiligo": 0.9992590546607971,
+      "acne": 1.583275297889486e-05,
+      "hyperpigmentation": 6.387606958924152e-07
+    },
+    "entropy": 0.006519251968711615,
+    "timestamp": "08/09/2025, 02:09:53"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9707219004631042,
+    "probabilities": {
+      "Nail_psoriasis": 6.676424618490273e-06,
+      "SJS-TEN": 0.008778242394328117,
+      "Vitiligo": 0.02047811821103096,
+      "acne": 1.503687508375151e-05,
+      "hyperpigmentation": 0.9707219004631042
+    },
+    "entropy": 0.15028801560401917,
+    "timestamp": "08/09/2025, 02:10:18"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9996103644371033,
+    "probabilities": {
+      "Nail_psoriasis": 0.00014351608115248382,
+      "SJS-TEN": 6.687254790449515e-05,
+      "Vitiligo": 0.9996103644371033,
+      "acne": 1.5993229681043886e-05,
+      "hyperpigmentation": 0.00016319692076649517
+    },
+    "entropy": 0.003902115859091282,
+    "timestamp": "08/09/2025, 02:11:15"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9546335935592651,
+    "probabilities": {
+      "Nail_psoriasis": 0.0002162128803320229,
+      "SJS-TEN": 0.9546335935592651,
+      "Vitiligo": 0.012940967455506325,
+      "acne": 0.012356621213257313,
+      "hyperpigmentation": 0.01985250785946846
+    },
+    "entropy": 0.2345050871372223,
+    "timestamp": "08/09/2025, 02:11:30"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.42610079050064087,
+    "probabilities": {
+      "Nail_psoriasis": 0.0014392638113349676,
+      "SJS-TEN": 0.40874215960502625,
+      "Vitiligo": 0.42610079050064087,
+      "acne": 0.13688865303993225,
+      "hyperpigmentation": 0.026829203590750694
+    },
+    "entropy": 1.1078954935073853,
+    "timestamp": "08/09/2025, 02:12:00"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9546335935592651,
+    "probabilities": {
+      "Nail_psoriasis": 0.0002162128803320229,
+      "SJS-TEN": 0.9546335935592651,
+      "Vitiligo": 0.012940967455506325,
+      "acne": 0.012356621213257313,
+      "hyperpigmentation": 0.01985250785946846
+    },
+    "entropy": 0.2345050871372223,
+    "timestamp": "08/09/2025, 02:12:10"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9956012964248657,
+    "probabilities": {
+      "Nail_psoriasis": 0.003754757344722748,
+      "SJS-TEN": 0.0002930937916971743,
+      "Vitiligo": 0.9956012964248657,
+      "acne": 0.0003051700768992305,
+      "hyperpigmentation": 4.573883779812604e-05
+    },
+    "entropy": 0.03066990338265896,
+    "timestamp": "08/09/2025, 02:12:18"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9995263814926147,
+    "probabilities": {
+      "Nail_psoriasis": 3.8471349398605525e-05,
+      "SJS-TEN": 0.9995263814926147,
+      "Vitiligo": 0.00032767828088253736,
+      "acne": 0.00010120676597580314,
+      "hyperpigmentation": 6.365702120092465e-06
+    },
+    "entropy": 0.004500767681747675,
+    "timestamp": "08/09/2025, 02:12:31"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 1.0,
+      "SJS-TEN": 3.4216625088845376e-09,
+      "Vitiligo": 7.1141985635847504e-09,
+      "acne": 1.819607131636758e-09,
+      "hyperpigmentation": 1.7128857360271255e-11
+    },
+    "entropy": 2.2277787081748102e-07,
+    "timestamp": "08/09/2025, 02:13:02"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999971389770508,
+    "probabilities": {
+      "Nail_psoriasis": 3.514533108983642e-09,
+      "SJS-TEN": 0.9999971389770508,
+      "Vitiligo": 6.556042109195914e-08,
+      "acne": 2.699541255424265e-06,
+      "hyperpigmentation": 1.2628245116275139e-09
+    },
+    "entropy": 3.862758967443369e-05,
+    "timestamp": "08/09/2025, 02:13:12"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9261699318885803,
+    "probabilities": {
+      "Nail_psoriasis": 0.012814842164516449,
+      "SJS-TEN": 0.9261699318885803,
+      "Vitiligo": 0.006629928946495056,
+      "acne": 0.05287228524684906,
+      "hyperpigmentation": 0.0015130406245589256
+    },
+    "entropy": 0.32539102435112,
+    "timestamp": "08/09/2025, 02:13:52"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "08/09/2025, 02:14:30"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9995263814926147,
+    "probabilities": {
+      "Nail_psoriasis": 3.8471349398605525e-05,
+      "SJS-TEN": 0.9995263814926147,
+      "Vitiligo": 0.00032767828088253736,
+      "acne": 0.00010120676597580314,
+      "hyperpigmentation": 6.365702120092465e-06
+    },
+    "entropy": 0.004500767681747675,
+    "timestamp": "08/09/2025, 02:15:46"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9999651908874512,
+    "probabilities": {
+      "Nail_psoriasis": 8.36997787700966e-06,
+      "SJS-TEN": 2.5872182959574275e-05,
+      "Vitiligo": 0.9999651908874512,
+      "acne": 1.6671567948378652e-07,
+      "hyperpigmentation": 4.4448017888498725e-07
+    },
+    "entropy": 0.00041499504004605114,
+    "timestamp": "08/09/2025, 02:16:09"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999902248382568,
+    "probabilities": {
+      "Nail_psoriasis": 3.470553358586592e-11,
+      "SJS-TEN": 4.830655598198064e-06,
+      "Vitiligo": 4.903527951682918e-06,
+      "acne": 5.569549266226659e-10,
+      "hyperpigmentation": 0.9999902248382568
+    },
+    "entropy": 0.0001288441417273134,
+    "timestamp": "08/09/2025, 02:16:36"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9624683856964111,
+    "probabilities": {
+      "Nail_psoriasis": 0.035826925188302994,
+      "SJS-TEN": 0.0012311495374888182,
+      "Vitiligo": 0.9624683856964111,
+      "acne": 0.000293590419460088,
+      "hyperpigmentation": 0.00017987859610002488
+    },
+    "entropy": 0.16827556490898132,
+    "timestamp": "08/09/2025, 02:40:45"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999681711196899,
+    "probabilities": {
+      "Nail_psoriasis": 9.622868057945766e-10,
+      "SJS-TEN": 2.8240990559424972e-06,
+      "Vitiligo": 2.90183652396081e-05,
+      "acne": 1.9619578850438302e-08,
+      "hyperpigmentation": 0.9999681711196899
+    },
+    "entropy": 0.0003714222984854132,
+    "timestamp": "08/09/2025, 06:07:47"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.4728119671344757,
+    "probabilities": {
+      "Nail_psoriasis": 0.004599384497851133,
+      "SJS-TEN": 0.005106249824166298,
+      "Vitiligo": 0.4728119671344757,
+      "acne": 0.29004165530204773,
+      "hyperpigmentation": 0.2274407595396042
+    },
+    "entropy": 1.1016662120819092,
+    "timestamp": "08/09/2025, 06:08:00"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9995918869972229,
+    "probabilities": {
+      "Nail_psoriasis": 5.510181654244661e-05,
+      "SJS-TEN": 4.567487121676095e-05,
+      "Vitiligo": 0.9995918869972229,
+      "acne": 1.28283056710643e-06,
+      "hyperpigmentation": 0.0003059748560190201
+    },
+    "entropy": 0.003898163326084614,
+    "timestamp": "08/09/2025, 06:08:36"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.749136745929718,
+    "probabilities": {
+      "Nail_psoriasis": 0.007261640392243862,
+      "SJS-TEN": 0.09886864572763443,
+      "Vitiligo": 0.749136745929718,
+      "acne": 0.13594375550746918,
+      "hyperpigmentation": 0.00878925435245037
+    },
+    "entropy": 0.7938069701194763,
+    "timestamp": "08/09/2025, 06:08:58"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9992590546607971,
+    "probabilities": {
+      "Nail_psoriasis": 0.00014033577463123947,
+      "SJS-TEN": 0.0005841990350745618,
+      "Vitiligo": 0.9992590546607971,
+      "acne": 1.583275297889486e-05,
+      "hyperpigmentation": 6.387606958924152e-07
+    },
+    "entropy": 0.006519251968711615,
+    "timestamp": "08/09/2025, 08:41:52"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.977313220500946,
+    "probabilities": {
+      "Nail_psoriasis": 0.0010812170803546906,
+      "SJS-TEN": 0.977313220500946,
+      "Vitiligo": 0.0038400497287511826,
+      "acne": 0.017659621313214302,
+      "hyperpigmentation": 0.00010604830458760262
+    },
+    "entropy": 0.12342429906129837,
+    "timestamp": "08/09/2025, 08:42:02"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.4728119671344757,
+    "probabilities": {
+      "Nail_psoriasis": 0.004599384497851133,
+      "SJS-TEN": 0.005106249824166298,
+      "Vitiligo": 0.4728119671344757,
+      "acne": 0.29004165530204773,
+      "hyperpigmentation": 0.2274407595396042
+    },
+    "entropy": 1.1016662120819092,
+    "timestamp": "08/09/2025, 08:43:23"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Unknown-Cannot Predict",
+    "confidence": 0.41284993290901184,
+    "probabilities": {
+      "Nail_psoriasis": 0.01156594604253769,
+      "SJS-TEN": 0.41284993290901184,
+      "Vitiligo": 0.3896433711051941,
+      "acne": 0.16302339732646942,
+      "hyperpigmentation": 0.02291727066040039
+    },
+    "entropy": 1.1662992238998413,
+    "timestamp": "08/09/2025, 08:43:34"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "08/09/2025, 10:11:12"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "14/09/2025, 04:19:11"
+  },
+  {
+    "email": "karthik@gmail.com",
+    "prediction": "hyperpigmentation",
+    "confidence": 0.9999991655349731,
+    "probabilities": {
+      "Nail_psoriasis": 1.7397853990797074e-11,
+      "SJS-TEN": 4.4947046973220495e-08,
+      "Vitiligo": 8.036144549805613e-07,
+      "acne": 5.634123723119444e-10,
+      "hyperpigmentation": 0.9999991655349731
+    },
+    "entropy": 1.28646124721854e-05,
+    "timestamp": "14/09/2025, 04:20:48"
+  },
+  {
+    "email": "karthik@gmail.com",
+    "prediction": "Vitiligo",
+    "confidence": 0.9992590546607971,
+    "probabilities": {
+      "Nail_psoriasis": 0.00014033577463123947,
+      "SJS-TEN": 0.0005841990350745618,
+      "Vitiligo": 0.9992590546607971,
+      "acne": 1.583275297889486e-05,
+      "hyperpigmentation": 6.387606958924152e-07
+    },
+    "entropy": 0.006519251968711615,
+    "timestamp": "14/09/2025, 04:21:00"
+  },
+  {
+    "email": "karthik@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.977313220500946,
+    "probabilities": {
+      "Nail_psoriasis": 0.0010812170803546906,
+      "SJS-TEN": 0.977313220500946,
+      "Vitiligo": 0.0038400497287511826,
+      "acne": 0.017659621313214302,
+      "hyperpigmentation": 0.00010604830458760262
+    },
+    "entropy": 0.12342429906129837,
+    "timestamp": "14/09/2025, 04:21:19"
+  },
+  {
+    "email": "buja@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 1.0,
+      "SJS-TEN": 3.4216625088845376e-09,
+      "Vitiligo": 7.1141985635847504e-09,
+      "acne": 1.819607131636758e-09,
+      "hyperpigmentation": 1.7128857360271255e-11
+    },
+    "entropy": 2.2277787081748102e-07,
+    "timestamp": "14/09/2025, 04:22:49"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9997242093086243,
+    "probabilities": {
+      "Nail_psoriasis": 0.9997242093086243,
+      "SJS-TEN": 1.005861304292921e-05,
+      "Vitiligo": 0.00022423626796808094,
+      "acne": 4.119337609154172e-05,
+      "hyperpigmentation": 2.2718442949098971e-07
+    },
+    "entropy": 0.002695087343454361,
+    "timestamp": "14/09/2025, 04:40:31"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "14/09/2025, 04:40:58"
+  },
+  {
+    "email": "sai@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 1.0,
+    "probabilities": {
+      "Nail_psoriasis": 1.0,
+      "SJS-TEN": 3.4216625088845376e-09,
+      "Vitiligo": 7.1141985635847504e-09,
+      "acne": 1.819607131636758e-09,
+      "hyperpigmentation": 1.7128857360271255e-11
+    },
+    "entropy": 2.2277787081748102e-07,
+    "timestamp": "14/09/2025, 05:17:13"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "02/10/2025, 09:01:52"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "02/10/2025, 09:02:16"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:03:11"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:05:32"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:11:18"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:13:07"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:13:46"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "02/10/2025, 09:18:58"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9999996423721313,
+    "probabilities": {
+      "Nail_psoriasis": 3.589647296856763e-13,
+      "SJS-TEN": 3.3684884215290367e-07,
+      "Vitiligo": 9.783424070874958e-10,
+      "acne": 0.9999996423721313,
+      "hyperpigmentation": 1.6104338695921427e-10
+    },
+    "entropy": 5.388945282902569e-06,
+    "timestamp": "02/10/2025, 09:20:38"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9997473359107971,
+    "probabilities": {
+      "Nail_psoriasis": 3.467445139904157e-07,
+      "SJS-TEN": 0.0002488222380634397,
+      "Vitiligo": 2.9732757411693456e-06,
+      "acne": 0.9997473359107971,
+      "hyperpigmentation": 4.4260227127779217e-07
+    },
+    "entropy": 0.002366982400417328,
+    "timestamp": "02/10/2025, 09:23:24"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "acne",
+    "confidence": 0.9970107078552246,
+    "probabilities": {
+      "Nail_psoriasis": 1.256209571920408e-07,
+      "SJS-TEN": 0.0021865395829081535,
+      "Vitiligo": 0.0006173753063194454,
+      "acne": 0.9970107078552246,
+      "hyperpigmentation": 0.00018513320537749678
+    },
+    "entropy": 0.022533820942044258,
+    "timestamp": "02/10/2025, 09:25:08"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "Nail_psoriasis",
+    "confidence": 0.9997242093086243,
+    "probabilities": {
+      "Nail_psoriasis": 0.9997242093086243,
+      "SJS-TEN": 1.005861304292921e-05,
+      "Vitiligo": 0.00022423626796808094,
+      "acne": 4.119337609154172e-05,
+      "hyperpigmentation": 2.2718442949098971e-07
+    },
+    "entropy": 0.002695087343454361,
+    "timestamp": "02/10/2025, 09:25:55"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.977313220500946,
+    "probabilities": {
+      "Nail_psoriasis": 0.0010812170803546906,
+      "SJS-TEN": 0.977313220500946,
+      "Vitiligo": 0.0038400497287511826,
+      "acne": 0.017659621313214302,
+      "hyperpigmentation": 0.00010604830458760262
+    },
+    "entropy": 0.12342429906129837,
+    "timestamp": "02/10/2025, 09:26:04"
+  },
+  {
+    "email": "saras@gmail.com",
+    "prediction": "SJS-TEN",
+    "confidence": 0.9999971389770508,
+    "probabilities": {
+      "Nail_psoriasis": 3.514533108983642e-09,
+      "SJS-TEN": 0.9999971389770508,
+      "Vitiligo": 6.556042109195914e-08,
+      "acne": 2.699541255424265e-06,
+      "hyperpigmentation": 1.2628245116275139e-09
+    },
+    "entropy": 3.862758967443369e-05,
+    "timestamp": "02/10/2025, 09:26:16"
+  }
+]
